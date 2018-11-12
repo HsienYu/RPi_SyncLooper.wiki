@@ -48,9 +48,14 @@ If you want setup each pi has its own ip address and run them via network switch
 
 **download ready made IMG file**
 
-remember to setup network from SDcard or via terminal console
-        
+1. download IMG file from https://drive.google.com/open?id=10wEXzkD2qDfRM4u9-yevPR09CQiCEB8p
 
+2. flash it to SDcard
+ 
+3. remember to setup network from SDcard or via terminal console
+
+4. boot up your pi
+        
 
 
 
