@@ -28,8 +28,9 @@ Welcome to the RPi_SyncLooper wiki!
 
 13. setup internet configuration, you can setup that via terminal console or take out SDcard then read it by your computer
 
-option 1:
-edit /boot/dhcpcd.conf for static ip make all the pi in same network
+      option 1:
+        edit /boot/dhcpcd.conf for static ip make all the pi in same network:
+        
 
 
 
