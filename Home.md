@@ -44,8 +44,11 @@ If you want setup each pi has its own ip address and run them via network switch
      static domain_name_servers=192.168.0.1 8.8.8.8
 
 
+-----------------------------------------------------------------------------
 
-          
+**download ready made IMG file**
+
+remember to setup network from SDcard or via terminal console
         
 
 
