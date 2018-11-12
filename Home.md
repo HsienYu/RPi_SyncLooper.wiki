@@ -26,12 +26,27 @@ Welcome to the RPi_SyncLooper wiki!
 
 12. done!
 
-13. setup internet configuration, you can setup that via terminal console or take out SDcard then read it by your computer
+13. you can setup that via terminal console or take out SDcard(/boot partition) via your computer
 
-      option 1:
-        edit /boot/dhcpcd.conf for static ip make all the pi in same network:
+If you are using router for networking, you just need to connect each RaspberryPi to router by ethernet cable. 
+
+If you want to setup WIFI, you can edit /boot/wpa_supplicant.conf:
+     ssid - your wifi network name
+     psk  - your wifi password
+
+If you want setup each pi has its own ip address and run them via network switch - 
+
+     edit /boot/dhcpcd.conf:
+
+     interface eth0
+     static ip_address=192.168.0.10/24	-  give each Pi different ip_address
+     static routers=192.168.0.1
+     static domain_name_servers=192.168.0.1 8.8.8.8
+
+
+
+          
         
-
 
 
 
