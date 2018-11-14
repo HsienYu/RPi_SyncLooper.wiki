@@ -30,9 +30,18 @@ Welcome to the RPi_SyncLooper wiki!
 
 If you are using router for networking, you just need to connect each RaspberryPi to router by ethernet cable. 
 
-If you want to setup WIFI, you can edit /boot/wpa_supplicant.conf:
-     ssid - your wifi network name
-     psk  - your wifi password
+If you want to setup WIFI, you can 
+     
+     edit /boot/wpa_supplicant.conf:
+     
+     country=TW
+     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+     update_config=1
+     network={
+        ssid="YourNetworkSSID" 
+        psk="password"
+     }
+
 
 If you want setup each pi has its own ip address and run them via network switch - 
 
@@ -56,7 +65,6 @@ If you want setup each pi has its own ip address and run them via network switch
 
 4. boot up your pi
         
-
 
 
 
